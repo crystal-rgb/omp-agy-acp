@@ -1,0 +1,30 @@
+{
+	"name": "omp-agy-acp",
+	"version": "0.1.0",
+	"private": true,
+	"description": "Runs the official Google Antigravity CLI (agy acp) as an Oh My Pi model provider",
+	"keywords": [
+		"omp",
+		"oh-my-pi",
+		"antigravity",
+		"agy",
+		"acp"
+	],
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/crystal-rgb/omp-agy-acp.git"
+	},
+	"license": "MIT",
+	"type": "module",
+	"omp": {
+		"extensions": [
+			"./src/index.ts"
+		]
+	},
+	"scripts": {
+		"test": "node --test --test-timeout=20000 \"test/*.test.ts\""
+	},
+	"engines": {
+		"node": ">=22.18"
+	}
+}
