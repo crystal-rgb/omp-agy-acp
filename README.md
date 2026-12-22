@@ -1,8 +1,8 @@
 # omp-agy-acp
 
-Use the official Antigravity CLI agent from inside Oh My Pi (OMP) and Tern.
+An ACP interface for using your own Antigravity CLI in Oh My Pi (OMP) and Tern.
 
-The extension starts your own, unmodified `agy acp`, the [ACP server Google documents for other clients](https://antigravity.google/docs/cli/acp), and OMP acts as its interface. Antigravity stays the agent: it runs its own agent loop, with its own instructions, sign-in and quota.
+It starts your installed, unmodified `agy acp`, the [ACP server Google documents for other clients](https://antigravity.google/docs/cli/acp), and shows the conversation in OMP. Antigravity does the work, with its own instructions, sign-in and quota.
 
 Built for OMP 19.8.9 and AGY 1.6.2, tested on Windows only. No dependencies to install, no build step.
 

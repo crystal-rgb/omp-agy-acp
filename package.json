@@ -2,7 +2,7 @@
 	"name": "omp-agy-acp",
 	"version": "0.1.0",
 	"private": true,
-	"description": "Use the official, unmodified Antigravity CLI agent (agy acp) from inside Oh My Pi. Unofficial.",
+	"description": "ACP interface for using your own Antigravity CLI in Oh My Pi and Tern. Unofficial.",
 	"keywords": [
 		"omp",
 		"oh-my-pi",
