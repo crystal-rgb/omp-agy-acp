@@ -1,19 +1,22 @@
 # omp-agy-acp
 
-Antigravity models in Oh My Pi (OMP) and Tern, run by the official, unmodified Antigravity CLI (`agy acp`).
-The extension uses the login `agy` already has. It never reads, copies or refreshes credentials.
+Use the official Antigravity CLI agent from inside Oh My Pi (OMP) and Tern.
+
+The extension starts your own, unmodified `agy acp`, the [ACP server Google documents for other clients](https://antigravity.google/docs/cli/acp), and OMP acts as its interface. Antigravity stays the agent: it runs its own agent loop, with its own instructions, sign-in and quota.
 
 Built for OMP 19.8.9 and AGY 1.6.2, tested on Windows only. No dependencies to install, no build step.
 
-## Before you use it: Google's terms
+## How it relates to Google's terms
 
-This is an unofficial project, not affiliated with Google or OMP. Whether Google allows it is **not settled**:
+[Antigravity's terms](https://antigravity.google/terms) permit running the unmodified harness through its supported interfaces, including a third-party interface over ACP and added MCP servers. This extension is built on those two:
 
-- [Antigravity's terms](https://antigravity.google/terms) permit running the unmodified harness through ACP with a third-party interface. They forbid using its credentials in other software and turning it into a raw model proxy for another agent.
-- This extension runs the unmodified `agy`, which keeps its own agent, login and permission checks. But it appears in OMP as a model provider, and OMP's summaries and side questions also go through `agy`.
-- In November 2026, under earlier terms, [Google staff said](https://discuss.ai.google.dev/t/policy-question-omp-hosting-unmodified-antigravity-acp-for-one-user/199753) that a similar OMP extension was not permitted on personal plans.
+- **Unmodified `agy`**, started with its documented `acp` command. Nothing in it is patched or bypassed.
+- **No credentials.** It never reads, copies or refreshes your sign-in, and never contacts Google's servers itself. Only `agy` does.
+- **Only what `agy` offers.** It lists the models `agy` reports for your account and adds no others.
+- **Permission checks stay on.** It never uses `--dangerously-skip-permissions`.
+- **One person, one account.** It has no account switching, pooling or sharing. Please don't use it for that.
 
-Google can suspend Antigravity access for violations. Use it at your own risk. Officially supported alternatives in OMP are a Gemini API key and, for eligible subscribers, [the Google AI Ultra plan](https://aistudio.google.com/docs/google-ai-plan-in-other-apps).
+This is an unofficial project, not affiliated with or approved by Google or OMP. The terms also forbid using the harness as a raw model proxy for another agent, and Google may see this differently: OMP lists Antigravity in its model picker, and sends its summaries and side questions to it as separate conversations. In November 2026, under earlier terms, [Google staff said](https://discuss.ai.google.dev/t/policy-question-omp-hosting-unmodified-antigravity-acp-for-one-user/199753) a similar OMP extension was not permitted on personal plans. Violations can lead to suspended Antigravity access, so read the terms and decide for yourself. OMP also supports Gemini API keys and [eligible Google AI Ultra plans](https://aistudio.google.com/docs/google-ai-plan-in-other-apps).
 
 ## Install
 

@@ -2,7 +2,7 @@
 	"name": "omp-agy-acp",
 	"version": "0.1.0",
 	"private": true,
-	"description": "Runs the official Google Antigravity CLI (agy acp) as an Oh My Pi model provider",
+	"description": "Use the official, unmodified Antigravity CLI agent (agy acp) from inside Oh My Pi. Unofficial.",
 	"keywords": [
 		"omp",
 		"oh-my-pi",
